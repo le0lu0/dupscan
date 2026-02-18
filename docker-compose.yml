@@ -1,0 +1,14 @@
+services:
+  dupscan:
+    image: dupscan:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      # Mount the directory you want to scan
+      # Example: - /Users/yourname/Documents:/scan/Documents
+      - ${SCAN_DIR:-.}:/scan
+    environment:
+      - TZ=Asia/Shanghai
+    restart: unless-stopped

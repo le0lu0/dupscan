@@ -1,0 +1,107 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Build output
+/build/
+/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+/logs/
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+/temp/
+
+# Web specific
+/node_modules/
+/package-lock.json
+/yarn.lock
+/dist/
+/build/
+*.bundle.js
+*.bundle.css
+*.min.js
+*.min.css
+
+# Frontend build artifacts
+/public/dist/
+/public/build/
+/assets/dist/
+/assets/build/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration files (if they contain sensitive data)
+config.yaml
+config.yml
+config.json
+config.toml
+!config.example.*
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Coverage reports
+/coverage/
+*.coverage
+*.coverprofile
+
+# Air live reload
+/tmp/
+.air.toml
+
+# Docker
+docker-compose.override.yml
+
+# Binary name (usually same as project name)
+{{BINARY_NAME}}
+{{PROJECT_NAME}}
+
+bin
+data
+test_dups
